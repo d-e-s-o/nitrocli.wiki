@@ -1,0 +1,25 @@
+This page is intended to evaluate the error messages returned by the libnitrokey commands used in the nitrocli commands.  Commands that are checked in the list have been evaluated.
+
+- [x] status
+- [ ] lock
+- [ ] config
+  - [ ] get
+  - [ ] set
+- [ ] storage
+  - [ ] open
+  - [ ] close
+  - [ ] status
+- [ ] otp
+  - [ ] get
+  - [ ] set
+  - [ ] status
+  - [ ] clear
+- [ ] pin
+  - [ ] clear
+  - [ ] set
+  - [ ] unblock
+- [ ] pws
+  - [ ] get
+  - [ ] set
+  - [ ] status
+  - [ ] clear
