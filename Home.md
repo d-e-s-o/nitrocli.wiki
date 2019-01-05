@@ -10,6 +10,8 @@ Feel free to add tasks to the list or check off completed ones. Release critical
 * [ ] (unassigned) change of update (firmware?) PIN
 * [ ] ([@d-e-s-o][]) [nitrokey-test][]: support `nitrokey::DeviceModel` parameter
   * [ ] (unassigned) add first device test
+* [ ] ([@robinkrahl][]) add `--model` option to select the device model to connect to
 
 [@d-e-s-o]: https://github.com/d-e-s-o
+[@robinkrahl]: https://github.com/robinkrahl
 [nitrokey-test]: https://github.com/d-e-s-o/nitrokey-test
