@@ -13,8 +13,10 @@ Feel free to add tasks to the list or check off completed ones. Release critical
   * [ ] ([@d-e-s-o][]) add first device test
 * [x] ([@robinkrahl][]) add `--model` option to select the device model to connect to
 * [x] ([@robinkrahl][]) add `--format` option to `otp set` and support base32 secrets ([#46][])
+* [ ] (unassigned) prototype extension mechanism ([#50][])
 
 [@d-e-s-o]: https://github.com/d-e-s-o
 [@robinkrahl]: https://github.com/robinkrahl
 [nitrokey-test]: https://github.com/d-e-s-o/nitrokey-test
 [#46]: https://github.com/d-e-s-o/nitrocli/issues/46
+[#50]: https://github.com/d-e-s-o/nitrocli/issues/50
