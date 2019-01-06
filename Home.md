@@ -15,6 +15,7 @@ Feel free to add tasks to the list or check off completed ones. Release critical
 * [x] ([@robinkrahl][]) add `--format` option to `otp set` and support base32 secrets ([#46][])
 * [ ] (unassigned) prototype extension mechanism ([#50][])
 * [ ] (unassigned) factory reset
+* [ ] (unassigned) implement `-V`/`--version` option for querying the program version (may need discussion first?)
 
 [@d-e-s-o]: https://github.com/d-e-s-o
 [@robinkrahl]: https://github.com/robinkrahl
