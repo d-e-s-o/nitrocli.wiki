@@ -6,7 +6,7 @@ Feel free to add tasks to the list or check off completed ones. Release critical
 
 * [ ] (unassigned) changing of the read-write state of the unencrypted volume – requires `nitrokey` changes
 * [ ] (unassigned) enabling of firmware upgrade mode
-* [ ] (unassigned) hidden volumes – requires `nitrokey` changes
+* [ ] (unassigned) hidden volumes
 * [ ] (unassigned) change of update (firmware?) PIN
 * [x] ([@d-e-s-o][]) ~~[nitrokey-test][]: support `nitrokey::DeviceModel` parameter~~
   * [ ] ([@d-e-s-o][]) refactor program to allow for intercepting of stdout/stderr
