@@ -1,0 +1,24 @@
+## Task List
+
+Feel free to add tasks to the list or check off completed ones. Release critical tasks should have an associated issue.
+
+*Before* taking on a work item, check whether it is still unassigned and put your name in place. Dependencies are (currently) indicated by increasing the indentation (won't work for multiple dependencies).
+
+* [ ] (unassigned) changing of the read-write state of the unencrypted volume – requires `nitrokey` changes
+* [ ] (unassigned) enabling of firmware upgrade mode
+* [ ] (unassigned) hidden volumes
+* [ ] (unassigned) change of update (firmware?) PIN
+* [x] ([@d-e-s-o][]) ~~[nitrokey-test][]: support `nitrokey::DeviceModel` parameter~~
+  * [ ] ([@d-e-s-o][]) refactor program to allow for intercepting of stdout/stderr
+    * [ ] ([@d-e-s-o][]) add first device test
+* [x] ([@robinkrahl][]) add `--model` option to select the device model to connect to
+* [x] ([@robinkrahl][]) add `--format` option to `otp set` and support base32 secrets ([#46][])
+* [ ] ([@d-e-s-o][]) prototype extension mechanism ([#50][])
+* [ ] (unassigned) factory reset
+* [ ] (unassigned) implement `-V`/`--version` option for querying the program version (may need discussion first?)
+
+[@d-e-s-o]: https://github.com/d-e-s-o
+[@robinkrahl]: https://github.com/robinkrahl
+[nitrokey-test]: https://github.com/d-e-s-o/nitrokey-test
+[#46]: https://github.com/d-e-s-o/nitrocli/issues/46
+[#50]: https://github.com/d-e-s-o/nitrocli/issues/50
