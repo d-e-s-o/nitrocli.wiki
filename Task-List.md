@@ -7,11 +7,18 @@ Feel free to add tasks to the list or check off completed ones. Release critical
 * [ ] (unassigned) hidden volumes
 * [ ] (unassigned) change of update (firmware?) PIN
 * [x] ([@d-e-s-o][]) ~~[nitrokey-test][]: support `nitrokey::DeviceModel` parameter~~
-  * [ ] ([@d-e-s-o][]) refactor program to allow for intercepting of stdout/stderr
-    * [ ] ([@d-e-s-o][]) add first device test
+  * [x] ([@d-e-s-o][]) refactor program to allow for intercepting of stdout/stderr
+    * [x] ([@d-e-s-o][]) add first integration test
+    * [ ] (unassigned) add tests for `config` command
+    * [ ] (unassigned) add tests for `lock` command
+    * [ ] (unassigned) add tests for `otp` command
+    * [ ] (unassigned) add tests for `pin` command
+    * [ ] (unassigned) add tests for `pws` command
+    * [ ] (unassigned) add tests for `storage` command
 * [x] ([@robinkrahl][]) add `--model` option to select the device model to connect to
 * [x] ([@robinkrahl][]) add `--format` option to `otp set` and support base32 secrets ([#46][])
-* [ ] ([@d-e-s-o][]) prototype extension mechanism ([#50][])
+* [x] ([@d-e-s-o][]) prototype extension mechanism ([#50][])
+  * [ ] ([@d-e-s-o][]) prototype a OTP CSV export plugin in Python ([#52])
 * [ ] (unassigned) factory reset
 * [ ] (unassigned) implement `-V`/`--version` option for querying the program version (may need discussion first?)
 
@@ -20,3 +27,4 @@ Feel free to add tasks to the list or check off completed ones. Release critical
 [nitrokey-test]: https://github.com/d-e-s-o/nitrokey-test
 [#46]: https://github.com/d-e-s-o/nitrocli/issues/46
 [#50]: https://github.com/d-e-s-o/nitrocli/issues/50
+[#52]: https://github.com/d-e-s-o/nitrocli/issues/52
