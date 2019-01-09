@@ -9,12 +9,13 @@ Feel free to add tasks to the list or check off completed ones. Release critical
 * [x] ([@d-e-s-o][]) ~~[nitrokey-test][]: support `nitrokey::DeviceModel` parameter~~
   * [x] ([@d-e-s-o][]) refactor program to allow for intercepting of stdout/stderr
     * [x] ([@d-e-s-o][]) add first integration test
-    * [ ] (unassigned) add tests for `config` command
-    * [ ] (unassigned) add tests for `lock` command
-    * [ ] (unassigned) add tests for `otp` command
-    * [ ] (unassigned) add tests for `pin` command
-    * [ ] (unassigned) add tests for `pws` command
-    * [ ] (unassigned) add tests for `storage` command
+      * [ ] ([@d-e-s-o][]) add non-interactive passphrase query ([#27])
+        * [ ] (unassigned) add tests for `config` command
+        * [ ] (unassigned) add tests for `lock` command
+        * [ ] (unassigned) add tests for `otp` command
+        * [ ] (unassigned) add tests for `pin` command
+        * [ ] (unassigned) add tests for `pws` command
+        * [ ] (unassigned) add tests for `storage` command
 * [x] ([@robinkrahl][]) add `--model` option to select the device model to connect to
 * [x] ([@robinkrahl][]) add `--format` option to `otp set` and support base32 secrets ([#46][])
 * [x] ([@d-e-s-o][]) prototype extension mechanism ([#50][])
@@ -25,6 +26,7 @@ Feel free to add tasks to the list or check off completed ones. Release critical
 [@d-e-s-o]: https://github.com/d-e-s-o
 [@robinkrahl]: https://github.com/robinkrahl
 [nitrokey-test]: https://github.com/d-e-s-o/nitrokey-test
+[#27]: https://github.com/d-e-s-o/nitrocli/issues/27
 [#46]: https://github.com/d-e-s-o/nitrocli/issues/46
 [#50]: https://github.com/d-e-s-o/nitrocli/issues/50
 [#52]: https://github.com/d-e-s-o/nitrocli/issues/52
