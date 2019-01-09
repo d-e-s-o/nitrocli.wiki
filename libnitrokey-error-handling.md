@@ -10,7 +10,21 @@ This page is intended to evaluate the error messages returned by the libnitrokey
   - [ ] close
   - [ ] status
 - [ ] otp
-  - [ ] get
+  - [x] get
+  <details><summary></summary>
+
+    - ```bash
+      $ nitrocli otp get 12
+      > Could not generate OTP: The given OTP slot is not programmed
+      ```
+    - ```bash
+      $ nitrocli otp get 255
+      > Could not generate OTP: The given slot is invalid
+      ```
+    - `-a`/`--algorithm` is under our control
+    - no `libnitrokey` errors triggerable through `-a totp -t`
+  </details>
+
   - [ ] set
   - [ ] status
   - [ ] clear
