@@ -18,7 +18,7 @@ Feel free to add tasks to the list or check off completed ones. Release critical
 * [x] ([@robinkrahl][]) add `--model` option to select the device model to connect to
 * [x] ([@robinkrahl][]) add `--format` option to `otp set` and support base32 secrets ([#46][])
 * [x] ([@d-e-s-o][]) prototype extension mechanism ([#50][])
-  * [ ] ([@d-e-s-o][]) prototype a OTP CSV export plugin in Python ([#52])
+  * [x] ([@d-e-s-o][]) prototype a OTP CSV export plugin in Python ([#52])
 * [ ] (unassigned) factory reset
 * [ ] (unassigned) implement `-V`/`--version` option for querying the program version (may need discussion first?)
 
