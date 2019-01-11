@@ -9,7 +9,7 @@ Feel free to add tasks to the list or check off completed ones. Release critical
 * [x] ([@d-e-s-o][]) ~~[nitrokey-test][]: support `nitrokey::DeviceModel` parameter~~
   * [x] ([@d-e-s-o][]) refactor program to allow for intercepting of stdout/stderr
     * [x] ([@d-e-s-o][]) add first integration test
-      * [ ] ([@d-e-s-o][]) add non-interactive passphrase query ([#27])
+      * [x] ([@d-e-s-o][]) add non-interactive passphrase query ([#27])
         * [ ] (unassigned) add tests for `config` command
         * [ ] (unassigned) add tests for `lock` command
         * [ ] (unassigned) add tests for `otp` command
