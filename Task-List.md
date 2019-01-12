@@ -23,10 +23,14 @@ Feel free to add tasks to the list or check off completed ones. Release critical
   * [x] ([@d-e-s-o][]) prototype a OTP CSV export plugin in Python ([#52])
 * [ ] (unassigned) factory reset
 * [ ] (unassigned) implement `-V`/`--version` option for querying the program version (may need discussion first?)
+* [ ] (nitrokey team) [see [#24]] We need a function to connect to a Nitrokey specified by either serial number or USB device
+  * [ ] (unassigned) Add a `--serial-number` and maybe a `--usb-path` option to `nitrocli`
+  * [ ] (unassigned) Change `nitrokey-test` to check for environment variable and invoke tests on correct device
 
 [@d-e-s-o]: https://github.com/d-e-s-o
 [@robinkrahl]: https://github.com/robinkrahl
 [nitrokey-test]: https://github.com/d-e-s-o/nitrokey-test
+[#24]: https://github.com/d-e-s-o/nitrocli/issues/24
 [#27]: https://github.com/d-e-s-o/nitrocli/issues/27
 [#46]: https://github.com/d-e-s-o/nitrocli/issues/46
 [#50]: https://github.com/d-e-s-o/nitrocli/issues/50
