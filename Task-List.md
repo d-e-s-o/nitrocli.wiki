@@ -2,7 +2,7 @@ Feel free to add tasks to the list or check off completed ones. Release critical
 
 *Before* taking on a work item, check whether it is still unassigned and put your name in place. Dependencies are (currently) indicated by increasing the indentation (won't work for multiple dependencies).
 
-* [ ] (unassigned) changing of the read-write state of the unencrypted volume – requires `nitrokey` changes
+* [ ] (unassigned) changing of the read-write state of the unencrypted volume
 * [ ] (unassigned) enabling of firmware upgrade mode
 * [ ] (unassigned) hidden volumes
 * [ ] (unassigned) change of update (firmware?) PIN
