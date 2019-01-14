@@ -14,7 +14,7 @@ Feel free to add tasks to the list or check off completed ones. Release critical
         * [ ] (unassigned) add tests for `config` command
         * [ ] (unassigned) add tests for `lock` command
         * [ ] ([@d-e-s-o][]) add tests for `otp` command
-        * [ ] (unassigned) add tests for `pin` command
+        * [x] ([@d-e-s-o][]) add tests for `pin` command
         * [ ] (unassigned) add tests for `pws` command
         * [ ] (unassigned) add tests for `storage` command
 * [x] ([@robinkrahl][]) add `--model` option to select the device model to connect to
