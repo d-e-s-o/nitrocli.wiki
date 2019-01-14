@@ -13,7 +13,7 @@ Feel free to add tasks to the list or check off completed ones. Release critical
       * [x] ([@d-e-s-o][]) add non-interactive passphrase query ([#27])
         * [ ] (unassigned) add tests for `config` command
         * [ ] (unassigned) add tests for `lock` command
-        * [ ] ([@d-e-s-o][]) add tests for `otp` command
+        * [x] ([@d-e-s-o][]) add tests for `otp` command
         * [x] ([@d-e-s-o][]) add tests for `pin` command
         * [ ] (unassigned) add tests for `pws` command
         * [ ] (unassigned) add tests for `storage` command
