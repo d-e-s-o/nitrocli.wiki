@@ -5,7 +5,7 @@ Feel free to add tasks to the list or check off completed ones. Release critical
 * [ ] (unassigned) changing of the read-write state of the unencrypted volume
 * [ ] (unassigned) enabling of firmware upgrade mode
 * [ ] (unassigned) export firmware
-* [ ] (unassigned) hidden volumes
+* [ ] ([@d-e-s-o][]) hidden volumes
 * [ ] (unassigned) change of update (firmware?) PIN
 * [x] ([@d-e-s-o][]) ~~[nitrokey-test][]: support `nitrokey::DeviceModel` parameter~~
   * [x] ([@d-e-s-o][]) refactor program to allow for intercepting of stdout/stderr
@@ -13,7 +13,7 @@ Feel free to add tasks to the list or check off completed ones. Release critical
       * [x] ([@d-e-s-o][]) add non-interactive passphrase query ([#27])
         * [ ] (unassigned) add tests for `config` command
         * [ ] (unassigned) add tests for `lock` command
-        * [ ] (unassigned) add tests for `otp` command
+        * [ ] ([@d-e-s-o][]) add tests for `otp` command
         * [ ] (unassigned) add tests for `pin` command
         * [ ] (unassigned) add tests for `pws` command
         * [ ] (unassigned) add tests for `storage` command
