@@ -6,6 +6,7 @@ This page is intended to evaluate the error messages returned by the libnitrokey
   - [ ] get
   - [ ] set
 - [ ] storage
+  - If no AES key is present, a distinct error code should be returned ([analog issue for Pro](https://github.com/Nitrokey/nitrokey-pro-firmware/issues/55)).
   - [ ] open
   - [ ] close
   - [ ] status
@@ -34,6 +35,7 @@ This page is intended to evaluate the error messages returned by the libnitrokey
   - [ ] unblock
 - [ ] pws
   - If the AES key cannot be decrypted, the device should return an AES decryption error instead of an unkown error (Storage only, [issue](https://github.com/Nitrokey/nitrokey-storage-firmware/issues/77)).
+  - If no AES key is present, a distinct error code should be returned ([issue](https://github.com/Nitrokey/nitrokey-pro-firmware/issues/55)).
   - [ ] get
   - [ ] set
   - [ ] status
