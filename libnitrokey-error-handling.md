@@ -2,9 +2,9 @@ This page is intended to evaluate the error messages returned by the libnitrokey
 
 - [x] status
 - [ ] lock
-- [ ] config
-  - [ ] get
-  - [ ] set
+- [x] config
+  - [x] get
+  - [x] set
 - [ ] storage
   - If no AES key is present, a distinct error code should be returned ([analog issue for Pro](https://github.com/Nitrokey/nitrokey-pro-firmware/issues/55)).
   - [ ] open
