@@ -33,6 +33,7 @@ This page is intended to evaluate the error messages returned by the libnitrokey
   - [ ] set
   - [ ] unblock
 - [ ] pws
+  - If the AES key cannot be decrypted, the device should return an AES decryption error instead of an unkown error (Storage only, [issue](https://github.com/Nitrokey/nitrokey-storage-firmware/issues/77)).
   - [ ] get
   - [ ] set
   - [ ] status
