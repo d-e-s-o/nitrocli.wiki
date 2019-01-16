@@ -43,3 +43,4 @@ This page is intended to evaluate the error messages returned by the libnitrokey
 
 Other:
 - Fail firmware export if unencrypted volume is not writable ([issue](https://github.com/Nitrokey/nitrokey-storage-firmware/issues/69)).
+- Return appropriate error if the slot number is invalid when creating a hidden volume ([issue](https://github.com/Nitrokey/libnitrokey/issues/147)).
