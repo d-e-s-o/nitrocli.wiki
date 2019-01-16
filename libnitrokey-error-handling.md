@@ -40,3 +40,6 @@ This page is intended to evaluate the error messages returned by the libnitrokey
   - [ ] set
   - [ ] status
   - [ ] clear
+
+Other:
+- Fail firmware export if unencrypted volume is not writable ([issue](https://github.com/Nitrokey/nitrokey-storage-firmware/issues/69)).
