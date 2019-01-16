@@ -36,6 +36,7 @@ This page is intended to evaluate the error messages returned by the libnitrokey
 - [ ] pws
   - If the AES key cannot be decrypted, the device should return an AES decryption error instead of an unkown error (Storage only, [issue](https://github.com/Nitrokey/nitrokey-storage-firmware/issues/77)).
   - If no AES key is present, a distinct error code should be returned ([issue](https://github.com/Nitrokey/nitrokey-pro-firmware/issues/55)).
+  - When accessing a slot that is not programmed, an appropriate error code should be returned instead of an empty string ([issue](https://github.com/Nitrokey/nitrokey-pro-firmware/issues/56)).
   - [ ] get
   - [ ] set
   - [ ] status
