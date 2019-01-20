@@ -26,7 +26,7 @@ Feel free to add tasks to the list or check off completed ones. Release critical
 * [ ] (nitrokey team) [see [#24]] We need a function to connect to a Nitrokey specified by either serial number or USB device – see also [Nitrokey/libnitrokey#138][]
   * [ ] (unassigned) Add a `--serial-number` and maybe a `--usb-path` option to `nitrocli`
   * [ ] (unassigned) Change `nitrokey-test` to check for environment variable and invoke tests on correct device
-* [ ] (unassigned) build AES key
+* [ ] ~~(unassigned) build AES key~~
 
 [@d-e-s-o]: https://github.com/d-e-s-o
 [@robinkrahl]: https://github.com/robinkrahl
