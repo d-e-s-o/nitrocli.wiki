@@ -7,6 +7,7 @@ This page is intended to evaluate the error messages returned by the libnitrokey
   - [x] set
 - [ ] storage
   - If no AES key is present, a distinct error code should be returned ([issue](https://github.com/Nitrokey/nitrokey-storage-firmware/issues/82)).
+  - It is questionable whether closing an already closed encrypted volume should go through just fine.
   - [ ] open
   - [ ] close
   - [ ] status
