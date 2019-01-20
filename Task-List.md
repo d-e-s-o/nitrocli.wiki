@@ -16,7 +16,7 @@ Feel free to add tasks to the list or check off completed ones. Release critical
         * [x] ([@d-e-s-o][]) add tests for `otp` command
         * [x] ([@d-e-s-o][]) add tests for `pin` command
         * [x] ([@d-e-s-o][]) add tests for `pws` command
-        * [ ] (unassigned) add tests for `storage` command
+        * [x] ([@d-e-s-o][]) add tests for `storage` command
 * [x] ([@robinkrahl][]) add `--model` option to select the device model to connect to
 * [x] ([@robinkrahl][]) add `--format` option to `otp set` and support base32 secrets ([#46][])
 * [x] ([@d-e-s-o][]) prototype extension mechanism ([#50][])
