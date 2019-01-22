@@ -5,14 +5,14 @@ Feel free to add tasks to the list or check off completed ones. Release critical
 * [ ] ([@d-e-s-o][]) changing of the read-write state of the unencrypted volume
   * [ ] (unassigned) export firmware
 * [ ] (unassigned) enabling of firmware upgrade mode
-* [ ] ([@d-e-s-o][]) hidden volumes
+* [x] ([@d-e-s-o][]) hidden volumes
 * [ ] (unassigned) change of update (firmware?) PIN
 * [x] ([@d-e-s-o][]) ~~[nitrokey-test][]: support `nitrokey::DeviceModel` parameter~~
   * [x] ([@d-e-s-o][]) refactor program to allow for intercepting of stdout/stderr
     * [x] ([@d-e-s-o][]) add first integration test
       * [x] ([@d-e-s-o][]) add non-interactive passphrase query ([#27])
         * [x] ([@d-e-s-o][]) add tests for `config` command
-        * [ ] ([@d-e-s-o][]) add tests for `lock` command
+        * [x] ([@d-e-s-o][]) add tests for `lock` command
         * [x] ([@d-e-s-o][]) add tests for `otp` command
         * [x] ([@d-e-s-o][]) add tests for `pin` command
         * [x] ([@d-e-s-o][]) add tests for `pws` command
@@ -21,7 +21,7 @@ Feel free to add tasks to the list or check off completed ones. Release critical
 * [x] ([@robinkrahl][]) add `--format` option to `otp set` and support base32 secrets ([#46][])
 * [x] ([@d-e-s-o][]) prototype extension mechanism ([#50][])
   * [x] ([@d-e-s-o][]) prototype a OTP CSV export plugin in Python ([#52])
-* [ ] ([@robinkrahl][]) factory reset
+* [ ] ([@robinkrahl][]) factory reset ([#71][]); blocked by root cause investigation [Nitrokey/nitrokey-storage-firmware#84][]
 * [x] ([@robinkrahl][]) implement `-V`/`--version` option for querying the program version
 * [ ] (nitrokey team) [see [#24]] We need a function to connect to a Nitrokey specified by either serial number or USB device – see also [Nitrokey/libnitrokey#138][]
   * [ ] (unassigned) Add a `--serial-number` and maybe a `--usb-path` option to `nitrocli`
@@ -36,4 +36,6 @@ Feel free to add tasks to the list or check off completed ones. Release critical
 [#46]: https://github.com/d-e-s-o/nitrocli/issues/46
 [#50]: https://github.com/d-e-s-o/nitrocli/issues/50
 [#52]: https://github.com/d-e-s-o/nitrocli/issues/52
+[#71]: https://github.com/d-e-s-o/nitrocli/pull/71
+[Nitrokey/nitrokey-storage-firmware#84]: https://github.com/Nitrokey/nitrokey-storage-firmware/issues/84
 [Nitrokey/libnitrokey#138]: https://github.com/Nitrokey/libnitrokey/pull/138
