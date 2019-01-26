@@ -21,7 +21,7 @@ Feel free to add tasks to the list or check off completed ones. Release critical
 * [x] ([@robinkrahl][]) add `--format` option to `otp set` and support base32 secrets ([#46][])
 * [x] ([@d-e-s-o][]) prototype extension mechanism ([#50][])
   * [x] ([@d-e-s-o][]) prototype a OTP CSV export plugin in Python ([#52])
-* [ ] ([@robinkrahl][]) factory reset ([#71][]); blocked by root cause investigation [Nitrokey/nitrokey-storage-firmware#84][]
+* [x] ([@robinkrahl][]) factory reset ([#71][])
 * [x] ([@robinkrahl][]) implement `-V`/`--version` option for querying the program version
 * [ ] (nitrokey team) [see [#24]] We need a function to connect to a Nitrokey specified by either serial number or USB device – see also [Nitrokey/libnitrokey#138][]
   * [ ] (unassigned) Add a `--serial-number` and maybe a `--usb-path` option to `nitrocli`
