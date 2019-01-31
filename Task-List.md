@@ -4,6 +4,8 @@ Feel free to add tasks to the list or check off completed ones. Release critical
 
 * [ ] ([@d-e-s-o][]) changing of the read-write state of the unencrypted volume
   * [ ] (unassigned) export firmware
+* [ ] (unassigned) add API for changing encrypted volume state to `nitrokey`
+  * [ ] (unassigned) changing of the read-write state of the encrypted volume
 * [ ] (unassigned) enabling of firmware upgrade mode
 * [x] ([@d-e-s-o][]) hidden volumes
 * [ ] (unassigned) change of update (firmware?) PIN
