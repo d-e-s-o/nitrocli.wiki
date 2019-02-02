@@ -2,8 +2,9 @@ Feel free to add tasks to the list or check off completed ones. Release critical
 
 *Before* taking on a work item, check whether it is still unassigned and put your name in place. Dependencies are (currently) indicated by increasing the indentation (won't work for multiple dependencies).
 
-* [ ] ([@d-e-s-o][]) changing of the read-write state of the unencrypted volume
-  * [ ] (unassigned) export firmware
+* [ ] ([@d-e-s-o][]) restructure `storage` command ([#80])
+  * [ ] ([@d-e-s-o][]) changing of the read-write state of the unencrypted volume
+    * [ ] (unassigned) export firmware
 * [x] ([@robinkrahl][]) add API for changing encrypted volume state to `nitrokey`
   * [ ] (unassigned) changing of the read-write state of the encrypted volume
 * [ ] (unassigned) enabling of firmware upgrade mode
@@ -39,5 +40,6 @@ Feel free to add tasks to the list or check off completed ones. Release critical
 [#50]: https://github.com/d-e-s-o/nitrocli/issues/50
 [#52]: https://github.com/d-e-s-o/nitrocli/issues/52
 [#71]: https://github.com/d-e-s-o/nitrocli/pull/71
+[#80]: https://github.com/d-e-s-o/nitrocli/issues/80
 [Nitrokey/nitrokey-storage-firmware#84]: https://github.com/Nitrokey/nitrokey-storage-firmware/issues/84
 [Nitrokey/libnitrokey#138]: https://github.com/Nitrokey/libnitrokey/pull/138
