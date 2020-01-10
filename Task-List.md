@@ -30,7 +30,7 @@ Feel free to add tasks to the list or check off completed ones. Release critical
   * [ ] (unassigned) Add a `--serial-number` and maybe a `--usb-path` option to `nitrocli`
   * [ ] (unassigned) Change `nitrokey-test` to check for environment variable and invoke tests on correct device
 * [ ] ~~(unassigned) build AES key~~
-* [ ] (unassigned) provide shell completion support for commands & arguments
+* [ ] (unassigned) provide shell completion support for commands & arguments ([#57][])
 
 [@d-e-s-o]: https://github.com/d-e-s-o
 [@robinkrahl]: https://github.com/robinkrahl
@@ -40,6 +40,7 @@ Feel free to add tasks to the list or check off completed ones. Release critical
 [#46]: https://github.com/d-e-s-o/nitrocli/issues/46
 [#50]: https://github.com/d-e-s-o/nitrocli/issues/50
 [#52]: https://github.com/d-e-s-o/nitrocli/issues/52
+[#57]: https://github.com/d-e-s-o/nitrocli/issues/57
 [#71]: https://github.com/d-e-s-o/nitrocli/pull/71
 [#80]: https://github.com/d-e-s-o/nitrocli/issues/80
 [Nitrokey/nitrokey-storage-firmware#84]: https://github.com/Nitrokey/nitrokey-storage-firmware/issues/84
