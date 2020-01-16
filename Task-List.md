@@ -26,11 +26,13 @@ Feel free to add tasks to the list or check off completed ones. Release critical
   * [x] ([@d-e-s-o][]) prototype a OTP CSV export plugin in Python ([#52])
 * [x] ([@robinkrahl][]) factory reset ([#71][])
 * [x] ([@robinkrahl][]) implement `-V`/`--version` option for querying the program version
-* [ ] (nitrokey team) [see [#24]] We need a function to connect to a Nitrokey specified by either serial number or USB device – see also [Nitrokey/libnitrokey#138][]
+* [x] ([@robinkrahl][]) [see [#24]] We need a function to connect to a Nitrokey specified by either serial number or USB device – see also [Nitrokey/libnitrokey#138][]
   * [ ] (unassigned) Add a `--serial-number` and maybe a `--usb-path` option to `nitrocli`
   * [ ] (unassigned) Change `nitrokey-test` to check for environment variable and invoke tests on correct device
 * [ ] ~~(unassigned) build AES key~~
 * [ ] (unassigned) provide shell completion support for commands & arguments ([#57][])
+* [ ] (unassigned) provide a command that shows SD card usage (`nitrokey::Storage::get_sd_card_usage`)
+* [ ] (unassigned) provide a command that fills the SD card with random data (`nitrokey::Storage::fill_sd_card`)
 
 [@d-e-s-o]: https://github.com/d-e-s-o
 [@robinkrahl]: https://github.com/robinkrahl
