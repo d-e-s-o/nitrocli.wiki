@@ -30,7 +30,7 @@ Feel free to add tasks to the list or check off completed ones. Release critical
   * [ ] (unassigned) Add a `--serial-number` and maybe a `--usb-path` option to `nitrocli`
   * [ ] (unassigned) Change `nitrokey-test` to check for environment variable and invoke tests on correct device
 * [ ] ~~(unassigned) build AES key~~
-* [ ] (unassigned) provide shell completion support for commands & arguments ([#57][])
+* [ ] ([@d-e-s-o][]) provide shell completion support for commands & arguments ([#57][])
 * [ ] (unassigned) provide a command that shows SD card usage (`nitrokey::Storage::get_sd_card_usage`)
 * [ ] (unassigned) provide a command that fills the SD card with random data (`nitrokey::Storage::fill_sd_card`)
 
