@@ -8,8 +8,17 @@ Feel free to add tasks to the list or check off completed ones. Release critical
 * [x] ([@robinkrahl][]) add API for changing encrypted volume state to `nitrokey`
   * [ ] (unassigned) changing of the read-write state of the encrypted volume
 * [ ] (unassigned) enabling of firmware upgrade mode
-* [x] ([@d-e-s-o][]) hidden volumes
 * [ ] (unassigned) change of update (firmware?) PIN
+* [x] ([@robinkrahl][]) [see [#24]] We need a function to connect to a Nitrokey specified by either serial number or USB device – see also [Nitrokey/libnitrokey#138][]
+  * [ ] (unassigned) Add a `--serial-number` and maybe a `--usb-path` option to `nitrocli`
+  * [ ] (unassigned) Change `nitrokey-test` to check for environment variable and invoke tests on correct device
+* [ ] ~~(unassigned) build AES key~~
+* [ ] (unassigned) provide a command that shows SD card usage (`nitrokey::Storage::get_sd_card_usage`)
+* [ ] (unassigned) provide a command that fills the SD card with random data (`nitrokey::Storage::fill_sd_card`)
+
+### Completed
+
+* [x] ([@d-e-s-o][]) hidden volumes
 * [x] ([@d-e-s-o][]) ~~[nitrokey-test][]: support `nitrokey::DeviceModel` parameter~~
   * [x] ([@d-e-s-o][]) refactor program to allow for intercepting of stdout/stderr
     * [x] ([@d-e-s-o][]) add first integration test
@@ -26,13 +35,7 @@ Feel free to add tasks to the list or check off completed ones. Release critical
   * [x] ([@d-e-s-o][]) prototype a OTP CSV export plugin in Python ([#52])
 * [x] ([@robinkrahl][]) factory reset ([#71][])
 * [x] ([@robinkrahl][]) implement `-V`/`--version` option for querying the program version
-* [x] ([@robinkrahl][]) [see [#24]] We need a function to connect to a Nitrokey specified by either serial number or USB device – see also [Nitrokey/libnitrokey#138][]
-  * [ ] (unassigned) Add a `--serial-number` and maybe a `--usb-path` option to `nitrocli`
-  * [ ] (unassigned) Change `nitrokey-test` to check for environment variable and invoke tests on correct device
-* [ ] ~~(unassigned) build AES key~~
 * [x] ([@d-e-s-o][]) provide shell completion support for commands & arguments ([#57][])
-* [ ] (unassigned) provide a command that shows SD card usage (`nitrokey::Storage::get_sd_card_usage`)
-* [ ] (unassigned) provide a command that fills the SD card with random data (`nitrokey::Storage::fill_sd_card`)
 
 [@d-e-s-o]: https://github.com/d-e-s-o
 [@robinkrahl]: https://github.com/robinkrahl
