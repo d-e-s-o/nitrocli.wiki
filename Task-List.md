@@ -13,6 +13,7 @@ Feel free to add tasks to the list or check off completed ones. Release critical
   * [x] ([@robinkrahl][]) Add a `--serial-number` and maybe a `--usb-path` option to `nitrocli` ([#119][], [#122][])
   * [ ] (unassigned) Change `nitrokey-test` to check for environment variable and invoke tests on correct device
 * [ ] ~~(unassigned) build AES key~~
+  * *I’m not entirely sure why this is crossed out.  Currently we build the AES keys after the factory reset.  Still, there is a use case for a separate build-keys command, e. g. after a factory reset using gnupg.  (I think you might even have to do this for new Nitrokey devices, but I’m not sure.)  We just have to make sure that we don’t run into [these](https://github.com/Nitrokey/nitrokey-storage-firmware/issues/80) [issues](https://github.com/Nitrokey/nitrokey-pro-firmware/issues/57), but I think that should be fine as we don’t execute the factory reset directly before the key generation.  —robinkrahl, 2020-09-10*
 * [x] ([@robinkrahl][]) provide a command that shows SD card usage (`nitrokey::Storage::get_sd_card_usage`) ([#124][])
 * [ ] (unassigned) provide a command that fills the SD card with random data (`nitrokey::Storage::fill_sd_card`)
 
