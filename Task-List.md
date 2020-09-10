@@ -10,10 +10,10 @@ Feel free to add tasks to the list or check off completed ones. Release critical
 * [ ] (unassigned) enabling of firmware upgrade mode
 * [ ] (unassigned) change of update (firmware?) PIN
 * [x] ([@robinkrahl][]) [see [#24]] We need a function to connect to a Nitrokey specified by either serial number or USB device – see also [Nitrokey/libnitrokey#138][]
-  * [ ] (unassigned) Add a `--serial-number` and maybe a `--usb-path` option to `nitrocli`
+  * [x] ([@robinkrahl][]) Add a `--serial-number` and maybe a `--usb-path` option to `nitrocli` ([#119][], [#122][])
   * [ ] (unassigned) Change `nitrokey-test` to check for environment variable and invoke tests on correct device
 * [ ] ~~(unassigned) build AES key~~
-* [ ] (unassigned) provide a command that shows SD card usage (`nitrokey::Storage::get_sd_card_usage`)
+* [x] ([@robinkrahl][]) provide a command that shows SD card usage (`nitrokey::Storage::get_sd_card_usage`) ([#124][])
 * [ ] (unassigned) provide a command that fills the SD card with random data (`nitrokey::Storage::fill_sd_card`)
 
 ### Completed
@@ -48,5 +48,8 @@ Feel free to add tasks to the list or check off completed ones. Release critical
 [#57]: https://github.com/d-e-s-o/nitrocli/issues/57
 [#71]: https://github.com/d-e-s-o/nitrocli/pull/71
 [#80]: https://github.com/d-e-s-o/nitrocli/issues/80
+[#119]: https://github.com/d-e-s-o/nitrocli/pull/119
+[#122]: https://github.com/d-e-s-o/nitrocli/pull/122
+[#124]: https://github.com/d-e-s-o/nitrocli/pull/124
 [Nitrokey/nitrokey-storage-firmware#84]: https://github.com/Nitrokey/nitrokey-storage-firmware/issues/84
 [Nitrokey/libnitrokey#138]: https://github.com/Nitrokey/libnitrokey/pull/138
