@@ -2,7 +2,6 @@ Feel free to add tasks to the list or check off completed ones. Release critical
 
 *Before* taking on a work item, check whether it is still unassigned and put your name in place. Dependencies are (currently) indicated by increasing the indentation (won't work for multiple dependencies).
 
-* [ ] ([@d-e-s-o][]) adjust [`nitrokey-test`](https://github.com/d-e-s-o/nitrokey-test) to work with Librem Key
 * [x] ([@d-e-s-o][]) restructure `storage` command ([#80])
   * [x] ([@d-e-s-o][]) changing of the read-write state of the unencrypted volume
     * [ ] (unassigned) export firmware
@@ -25,6 +24,7 @@ Feel free to add tasks to the list or check off completed ones. Release critical
 
 ### Completed
 
+* [x] ([@d-e-s-o][]) adjust [`nitrokey-test`](https://github.com/d-e-s-o/nitrokey-test) to work with Librem Key
 * [x] ([@d-e-s-o][]) hidden volumes
 * [x] ([@d-e-s-o][]) ~~[nitrokey-test][]: support `nitrokey::DeviceModel` parameter~~
   * [x] ([@d-e-s-o][]) refactor program to allow for intercepting of stdout/stderr
