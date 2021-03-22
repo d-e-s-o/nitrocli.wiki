@@ -10,6 +10,7 @@ Feel free to add tasks to the list or check off completed ones. Release critical
   * [ ] (unassigned) changing of the read-write state of the encrypted volume
 * [ ] (unassigned) enabling of firmware upgrade mode
 * [ ] (unassigned) change of update (firmware?) PIN
+* [ ] (unassigned) Add `--only-aes-key` option to `reset` command ([#69])
 * [x] ([@robinkrahl][]) [see [#24]] We need a function to connect to a Nitrokey specified by either serial number or USB device – see also [Nitrokey/libnitrokey#138][]
   * [x] ([@robinkrahl][]) Add a `--serial-number` and maybe a `--usb-path` option to `nitrocli` ([#119][], [#122][])
   * [ ] (unassigned) Change `nitrokey-test` to check for environment variable and invoke tests on correct device
@@ -54,6 +55,7 @@ Feel free to add tasks to the list or check off completed ones. Release critical
 [#50]: https://github.com/d-e-s-o/nitrocli/issues/50
 [#52]: https://github.com/d-e-s-o/nitrocli/issues/52
 [#57]: https://github.com/d-e-s-o/nitrocli/issues/57
+[#69]: https://github.com/d-e-s-o/nitrocli/issues/69
 [#71]: https://github.com/d-e-s-o/nitrocli/pull/71
 [#80]: https://github.com/d-e-s-o/nitrocli/issues/80
 [#119]: https://github.com/d-e-s-o/nitrocli/pull/119
