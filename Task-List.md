@@ -9,13 +9,9 @@ Feel free to add tasks to the list or check off completed ones. Release critical
   * [ ] (unassigned) changing of the read-write state of the encrypted volume
 * [ ] (unassigned) enabling of firmware upgrade mode
 * [ ] (unassigned) change of update (firmware?) PIN
-* [ ] (unassigned) Add `--only-aes-key` option to `reset` command ([#69])
 * [x] ([@robinkrahl][]) [see [#24]] We need a function to connect to a Nitrokey specified by either serial number or USB device – see also [Nitrokey/libnitrokey#138][]
   * [x] ([@robinkrahl][]) Add a `--serial-number` and maybe a `--usb-path` option to `nitrocli` ([#119][], [#122][])
   * [ ] (unassigned) Change `nitrokey-test` to check for environment variable and invoke tests on correct device
-* [ ] ~~(unassigned) build AES key~~
-  * *I’m not entirely sure why this is crossed out.  Currently we build the AES keys after the factory reset.  Still, there is a use case for a separate build-keys command, e. g. after a factory reset using gnupg.  (I think you might even have to do this for new Nitrokey devices, but I’m not sure.)  We just have to make sure that we don’t run into [these](https://github.com/Nitrokey/nitrokey-storage-firmware/issues/80) [issues](https://github.com/Nitrokey/nitrokey-pro-firmware/issues/57), but I think that should be fine as we don’t execute the factory reset directly before the key generation.  —robinkrahl, 2020-09-10*
-  * *We had this discussion over in [issue #69](https://github.com/d-e-s-o/nitrocli/issues/69) where we decided to ditch an external facing command* (d-e-s-o, 2020-10-07)
 * [ ] (unassigned) add more fields to status output
 * other nitrokey functions that we currently do not use:
   * `Storage::clear_new_sd_card_warning`
@@ -45,6 +41,7 @@ Feel free to add tasks to the list or check off completed ones. Release critical
 * [x] ([@d-e-s-o][]) provide shell completion support for commands & arguments ([#57][])
 * [x] ([@robinkrahl][]) provide a command that fills the SD card with random data (`nitrokey::Storage::fill_sd_card`)  ([#125][])
 * [x] ([@robinkrahl][]) provide a command that shows SD card usage (`nitrokey::Storage::get_sd_card_usage`) ([#124][])
+* [x] ([@robinkrahl][]) Add `--only-aes-key` option to `reset` command ([#69])
 
 [@d-e-s-o]: https://github.com/d-e-s-o
 [@robinkrahl]: https://github.com/robinkrahl
